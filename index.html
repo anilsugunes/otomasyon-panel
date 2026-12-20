@@ -228,7 +228,6 @@
       margin-top: auto;
     }
 
-    /* Alt durum şeridi */
     .status-bar {
       margin-top: 12px;
       padding: 10px 14px;
@@ -343,7 +342,7 @@
       const res = await fetch(`https://api.github.com/repos/${owner}/${repo}${path}`, {
         ...options,
         headers: {
-          "Authorization": `Bearer {token}`,
+          "Authorization": `Bearer ${token}`,
           "Accept": "application/vnd.github+json",
           ...(options.headers || {})
         }
@@ -416,7 +415,6 @@
             </div>`;
         }).join("");
 
-        // 6. Kart: Hızlı Kısayollar (3x2 tamamlama)
         const driveUrl = `https://drive.google.com/drive/u/0/my-drive`;
         const repoUrl = `https://github.com/${owner}/${repo}`;
         html += `
